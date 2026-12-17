@@ -1,0 +1,16 @@
+{
+  "title": "Resolution of Open Problem 11.10 (Nilpotence of the $\\tau$-Pure Prime Radical)",
+  "description": "This directory contains a complete, standalone Lean 4 formalization and independent Python verification resolving Open Problem 11.10 from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
