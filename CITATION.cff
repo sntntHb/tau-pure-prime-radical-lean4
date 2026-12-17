@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/tau-pure-prime-radical-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25311526"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25311526"
+    description: "Zenodo archived release"
 date-released: "2026-12-17"
